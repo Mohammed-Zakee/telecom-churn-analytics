@@ -1,0 +1,5 @@
+product,customers,churn_rate_pct,annual_revenue_lost_mn
+Enterprise fibre,858,6.6,25.7
+Mobile postpaid,6106,10.5,25.0
+Home broadband,3394,10.8,20.5
+TV,1642,10.4,4.4

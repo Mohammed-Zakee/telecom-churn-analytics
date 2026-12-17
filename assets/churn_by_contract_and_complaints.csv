@@ -1,0 +1,10 @@
+contract,complaints,customers,churn_rate_pct
+12-month,0,1965,3.8
+12-month,1,1186,7.0
+12-month,2+,466,11.6
+24-month,0,1340,2.8
+24-month,1,850,4.0
+24-month,2+,285,6.7
+Monthly,0,3277,13.1
+Monthly,1,1952,16.8
+Monthly,2+,679,25.9

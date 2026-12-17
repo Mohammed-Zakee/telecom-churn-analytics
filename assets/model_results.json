@@ -1,0 +1,28 @@
+{
+  "best": "Logistic regression",
+  "results": {
+    "Logistic regression": {
+      "roc_auc": 0.8008199451846559,
+      "pr_auc": 0.3775632861783766,
+      "top_decile_lift": 3.786407766990292
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.7543832431970886,
+      "pr_auc": 0.30300466175087093,
+      "top_decile_lift": 3.1715210355987056
+    }
+  },
+  "importance": {
+    "contract": 0.0875,
+    "tenure_months": 0.0844,
+    "usage_trend": 0.0319,
+    "price_increase": 0.0283,
+    "complaints_90d": 0.0254,
+    "network_quality": 0.0096,
+    "monthly_charge": 0.0041,
+    "channel": 0.0025,
+    "segment": 0.0025,
+    "product": 0.0015,
+    "district": 0.0006
+  }
+}

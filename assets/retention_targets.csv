@@ -1,0 +1,501 @@
+customer_id,district,channel,product,monthly_charge,churn_prob,annual_revenue_at_risk
+C008151,Colombo,Online,Enterprise fibre,37811.0,0.418,189660.0
+C011894,Matara,Online,Enterprise fibre,42394.0,0.361,183651.0
+C005435,Gampaha,Retail outlet,Enterprise fibre,49500.0,0.287,170478.0
+C000783,Kandy,Retail outlet,Enterprise fibre,32245.0,0.392,151680.0
+C006620,Gampaha,Retail outlet,Enterprise fibre,35447.0,0.355,151004.0
+C008790,Colombo,Online,Enterprise fibre,48021.0,0.245,141182.0
+C010087,Matara,Channel partner,Enterprise fibre,58264.0,0.198,138435.0
+C010183,Galle,Retail outlet,Enterprise fibre,37026.0,0.293,130183.0
+C001699,Kandy,Retail outlet,Enterprise fibre,33886.0,0.29,117923.0
+C001130,Gampaha,Direct sales,Enterprise fibre,28276.0,0.347,117741.0
+C011362,Kurunegala,Online,Enterprise fibre,41586.0,0.234,116773.0
+C002472,Galle,Direct sales,Enterprise fibre,46816.0,0.199,111797.0
+C000971,Colombo,Channel partner,Enterprise fibre,52351.0,0.177,111194.0
+C005225,Gampaha,Online,Enterprise fibre,32980.0,0.279,110417.0
+C008390,Colombo,Channel partner,Enterprise fibre,32616.0,0.277,108416.0
+C011030,Colombo,Channel partner,Enterprise fibre,43736.0,0.205,107591.0
+C010744,Kurunegala,Online,Enterprise fibre,40158.0,0.222,106981.0
+C001853,Gampaha,Direct sales,Enterprise fibre,21493.0,0.413,106519.0
+C011912,Colombo,Direct sales,Enterprise fibre,31441.0,0.277,104510.0
+C008399,Colombo,Retail outlet,Enterprise fibre,38807.0,0.219,101985.0
+C000341,Colombo,Online,Enterprise fibre,44280.0,0.183,97239.0
+C004095,Jaffna,Retail outlet,Enterprise fibre,39489.0,0.205,97143.0
+C005166,Colombo,Direct sales,Enterprise fibre,37093.0,0.216,96145.0
+C002389,Jaffna,Direct sales,Enterprise fibre,24516.0,0.318,93553.0
+C004540,Galle,Channel partner,Enterprise fibre,41831.0,0.183,91861.0
+C003550,Gampaha,Channel partner,Enterprise fibre,40443.0,0.186,90269.0
+C001941,Galle,Direct sales,Enterprise fibre,37319.0,0.201,90013.0
+C000233,Kurunegala,Direct sales,Enterprise fibre,25701.0,0.288,88823.0
+C006922,Colombo,Channel partner,Enterprise fibre,23063.0,0.318,88008.0
+C007302,Colombo,Direct sales,Enterprise fibre,29214.0,0.248,86941.0
+C005922,Jaffna,Channel partner,Enterprise fibre,39512.0,0.183,86768.0
+C006368,Kandy,Retail outlet,Enterprise fibre,40914.0,0.175,85919.0
+C001391,Matara,Online,Enterprise fibre,31650.0,0.225,85455.0
+C008968,Matara,Direct sales,Enterprise fibre,40614.0,0.172,83827.0
+C009506,Colombo,Channel partner,Enterprise fibre,52310.0,0.128,80348.0
+C004387,Galle,Online,Enterprise fibre,54993.0,0.121,79850.0
+C003785,Gampaha,Channel partner,Enterprise fibre,44662.0,0.147,78784.0
+C009842,Kandy,Direct sales,Enterprise fibre,28713.0,0.223,76836.0
+C006586,Gampaha,Channel partner,Enterprise fibre,36153.0,0.172,74620.0
+C007700,Kandy,Direct sales,Enterprise fibre,26874.0,0.23,74172.0
+C011880,Kandy,Channel partner,Enterprise fibre,39034.0,0.158,74008.0
+C002232,Galle,Retail outlet,Enterprise fibre,49467.0,0.124,73607.0
+C001679,Colombo,Direct sales,Enterprise fibre,55132.0,0.111,73436.0
+C004573,Galle,Channel partner,Enterprise fibre,35745.0,0.17,72920.0
+C005342,Colombo,Channel partner,Enterprise fibre,36786.0,0.164,72395.0
+C010357,Colombo,Online,Enterprise fibre,35042.0,0.172,72327.0
+C005008,Kandy,Retail outlet,Enterprise fibre,26678.0,0.224,71710.0
+C010845,Matara,Direct sales,Enterprise fibre,64111.0,0.091,70009.0
+C011342,Gampaha,Retail outlet,Enterprise fibre,36759.0,0.155,68372.0
+C001903,Colombo,Retail outlet,Enterprise fibre,24137.0,0.233,67487.0
+C006116,Batticaloa,Online,Enterprise fibre,43484.0,0.129,67313.0
+C001014,Kurunegala,Online,Enterprise fibre,59319.0,0.094,66912.0
+C007021,Galle,Retail outlet,Enterprise fibre,34039.0,0.162,66172.0
+C010198,Anuradhapura,Online,Enterprise fibre,38832.0,0.142,66170.0
+C011276,Matara,Retail outlet,Enterprise fibre,50849.0,0.108,65900.0
+C000820,Kandy,Direct sales,Enterprise fibre,41942.0,0.13,65430.0
+C008225,Anuradhapura,Direct sales,Enterprise fibre,30949.0,0.176,65364.0
+C009642,Kurunegala,Channel partner,Enterprise fibre,33066.0,0.164,65074.0
+C011347,Gampaha,Retail outlet,Enterprise fibre,43310.0,0.123,63926.0
+C004557,Gampaha,Retail outlet,Enterprise fibre,33407.0,0.159,63741.0
+C002724,Gampaha,Channel partner,Enterprise fibre,36059.0,0.146,63175.0
+C009527,Gampaha,Channel partner,Enterprise fibre,20188.0,0.259,62744.0
+C005064,Colombo,Direct sales,Enterprise fibre,35240.0,0.148,62586.0
+C002614,Gampaha,Direct sales,Enterprise fibre,45011.0,0.115,62115.0
+C009946,Colombo,Direct sales,Enterprise fibre,43569.0,0.118,61694.0
+C005640,Gampaha,Online,Enterprise fibre,30034.0,0.171,61630.0
+C008698,Galle,Channel partner,Enterprise fibre,44380.0,0.115,61244.0
+C003061,Colombo,Retail outlet,Enterprise fibre,42028.0,0.12,60520.0
+C002422,Colombo,Online,Enterprise fibre,47074.0,0.105,59313.0
+C002727,Colombo,Channel partner,Enterprise fibre,62890.0,0.078,58865.0
+C011220,Kurunegala,Online,Enterprise fibre,35747.0,0.137,58768.0
+C008850,Colombo,Channel partner,Enterprise fibre,25428.0,0.19,57976.0
+C005410,Gampaha,Online,Enterprise fibre,59578.0,0.081,57910.0
+C005534,Colombo,Retail outlet,Enterprise fibre,41712.0,0.115,57563.0
+C002482,Gampaha,Online,Enterprise fibre,46591.0,0.1,55909.0
+C002480,Gampaha,Direct sales,Enterprise fibre,28677.0,0.161,55404.0
+C005666,Anuradhapura,Channel partner,Enterprise fibre,31061.0,0.146,54419.0
+C007380,Kandy,Online,Enterprise fibre,37614.0,0.117,52810.0
+C005210,Colombo,Online,Enterprise fibre,34438.0,0.127,52484.0
+C003697,Gampaha,Channel partner,Enterprise fibre,26824.0,0.163,52468.0
+C005018,Gampaha,Online,Enterprise fibre,36364.0,0.12,52364.0
+C010115,Gampaha,Direct sales,Enterprise fibre,44034.0,0.099,52312.0
+C005476,Colombo,Retail outlet,Enterprise fibre,33402.0,0.13,52107.0
+C002044,Colombo,Direct sales,Enterprise fibre,29426.0,0.147,51907.0
+C011287,Matara,Channel partner,Enterprise fibre,30927.0,0.139,51586.0
+C007206,Gampaha,Retail outlet,Enterprise fibre,28847.0,0.149,51578.0
+C005084,Colombo,Retail outlet,Enterprise fibre,63802.0,0.067,51297.0
+C005995,Colombo,Channel partner,Enterprise fibre,32588.0,0.131,51228.0
+C008291,Gampaha,Direct sales,Enterprise fibre,39196.0,0.108,50798.0
+C000960,Galle,Direct sales,Enterprise fibre,45028.0,0.094,50792.0
+C004006,Colombo,Direct sales,Enterprise fibre,33255.0,0.126,50282.0
+C002391,Colombo,Channel partner,Home broadband,6983.0,0.6,50278.0
+C004992,Colombo,Direct sales,Enterprise fibre,42505.0,0.098,49986.0
+C009900,Kurunegala,Direct sales,Enterprise fibre,31540.0,0.132,49959.0
+C010041,Batticaloa,Online,Enterprise fibre,61140.0,0.068,49890.0
+C000176,Matara,Channel partner,Enterprise fibre,29895.0,0.139,49865.0
+C000214,Colombo,Channel partner,Enterprise fibre,34834.0,0.119,49743.0
+C000898,Kandy,Online,Enterprise fibre,43177.0,0.096,49740.0
+C008819,Colombo,Online,Enterprise fibre,25324.0,0.163,49534.0
+C011958,Matara,Channel partner,Enterprise fibre,42382.0,0.097,49333.0
+C011702,Matara,Retail outlet,Enterprise fibre,40568.0,0.101,49168.0
+C005788,Colombo,Online,Enterprise fibre,40030.0,0.102,48997.0
+C008221,Colombo,Online,Enterprise fibre,44742.0,0.091,48858.0
+C003526,Galle,Channel partner,Enterprise fibre,33297.0,0.119,47548.0
+C000064,Kurunegala,Channel partner,Enterprise fibre,63850.0,0.062,47504.0
+C009924,Gampaha,Online,Enterprise fibre,34394.0,0.114,47051.0
+C005577,Kurunegala,Retail outlet,Enterprise fibre,25271.0,0.155,47004.0
+C009828,Gampaha,Channel partner,Enterprise fibre,29855.0,0.131,46932.0
+C000473,Gampaha,Retail outlet,Home broadband,5803.0,0.673,46865.0
+C006502,Kurunegala,Online,Enterprise fibre,38832.0,0.1,46598.0
+C003261,Galle,Online,Enterprise fibre,45591.0,0.085,46503.0
+C001561,Kandy,Retail outlet,Enterprise fibre,48719.0,0.079,46186.0
+C003459,Galle,Channel partner,Enterprise fibre,49094.0,0.078,45952.0
+C009854,Matara,Channel partner,Enterprise fibre,30307.0,0.123,44733.0
+C007123,Gampaha,Retail outlet,Enterprise fibre,38053.0,0.097,44294.0
+C006336,Kurunegala,Retail outlet,Enterprise fibre,29460.0,0.125,44190.0
+C011971,Colombo,Channel partner,Enterprise fibre,25534.0,0.142,43510.0
+C005377,Colombo,Retail outlet,Enterprise fibre,57394.0,0.063,43390.0
+C004661,Batticaloa,Direct sales,Enterprise fibre,34956.0,0.103,43206.0
+C001467,Colombo,Channel partner,Enterprise fibre,15686.0,0.228,42917.0
+C000295,Jaffna,Online,Enterprise fibre,19182.0,0.186,42814.0
+C008782,Anuradhapura,Channel partner,Enterprise fibre,39936.0,0.088,42172.0
+C007535,Colombo,Online,Enterprise fibre,29188.0,0.12,42031.0
+C007209,Jaffna,Channel partner,Enterprise fibre,21594.0,0.161,41720.0
+C011734,Anuradhapura,Online,Home broadband,6690.0,0.516,41424.0
+C011199,Kurunegala,Online,Enterprise fibre,57436.0,0.06,41354.0
+C011484,Gampaha,Online,Enterprise fibre,38019.0,0.089,40604.0
+C011104,Kandy,Direct sales,Mobile postpaid,5353.0,0.632,40597.0
+C001585,Gampaha,Online,Home broadband,6251.0,0.539,40431.0
+C006175,Matara,Channel partner,Enterprise fibre,39906.0,0.084,40225.0
+C001529,Gampaha,Channel partner,Home broadband,4942.0,0.677,40149.0
+C004877,Colombo,Direct sales,Enterprise fibre,39795.0,0.083,39636.0
+C011566,Galle,Online,Enterprise fibre,35869.0,0.092,39599.0
+C011408,Anuradhapura,Online,Home broadband,6106.0,0.539,39494.0
+C010889,Colombo,Direct sales,Enterprise fibre,33464.0,0.098,39354.0
+C001003,Kandy,Online,Enterprise fibre,27698.0,0.118,39220.0
+C009746,Galle,Retail outlet,Enterprise fibre,32562.0,0.1,39074.0
+C009341,Colombo,Channel partner,Enterprise fibre,51683.0,0.063,39072.0
+C001733,Galle,Retail outlet,Enterprise fibre,39104.0,0.083,38948.0
+C007832,Colombo,Channel partner,Enterprise fibre,53191.0,0.061,38936.0
+C002327,Colombo,Online,Home broadband,7186.0,0.451,38891.0
+C008732,Kurunegala,Online,Home broadband,6730.0,0.48,38765.0
+C001846,Gampaha,Channel partner,Enterprise fibre,24981.0,0.129,38671.0
+C008045,Matara,Channel partner,Enterprise fibre,43430.0,0.074,38566.0
+C001463,Jaffna,Channel partner,Enterprise fibre,55159.0,0.058,38391.0
+C007125,Gampaha,Channel partner,Enterprise fibre,35710.0,0.089,38138.0
+C010908,Gampaha,Channel partner,Home broadband,6315.0,0.503,38117.0
+C003193,Colombo,Direct sales,Home broadband,4433.0,0.713,37929.0
+C007353,Colombo,Channel partner,Enterprise fibre,40840.0,0.077,37736.0
+C010734,Colombo,Channel partner,Enterprise fibre,29651.0,0.106,37716.0
+C011750,Colombo,Online,Enterprise fibre,53177.0,0.059,37649.0
+C009823,Kurunegala,Online,Enterprise fibre,28414.0,0.11,37506.0
+C009237,Kandy,Online,Enterprise fibre,38502.0,0.081,37424.0
+C008824,Gampaha,Direct sales,Enterprise fibre,48274.0,0.064,37074.0
+C003949,Gampaha,Direct sales,Mobile postpaid,5936.0,0.519,36969.0
+C008079,Colombo,Direct sales,Enterprise fibre,55953.0,0.055,36929.0
+C011339,Colombo,Retail outlet,Enterprise fibre,39963.0,0.077,36926.0
+C008654,Jaffna,Retail outlet,Enterprise fibre,37382.0,0.082,36784.0
+C007156,Colombo,Retail outlet,Enterprise fibre,34995.0,0.087,36535.0
+C005038,Gampaha,Online,Enterprise fibre,44757.0,0.068,36522.0
+C008449,Galle,Online,Enterprise fibre,50663.0,0.06,36477.0
+C008978,Gampaha,Online,Enterprise fibre,63161.0,0.048,36381.0
+C008710,Kurunegala,Direct sales,Enterprise fibre,30900.0,0.098,36338.0
+C011831,Batticaloa,Retail outlet,Enterprise fibre,42590.0,0.071,36287.0
+C003690,Colombo,Online,Home broadband,4512.0,0.668,36168.0
+C010248,Gampaha,Retail outlet,Enterprise fibre,39889.0,0.075,35900.0
+C009474,Jaffna,Direct sales,Enterprise fibre,23842.0,0.125,35763.0
+C004288,Colombo,Retail outlet,Enterprise fibre,34582.0,0.086,35689.0
+C009959,Gampaha,Channel partner,Home broadband,4115.0,0.721,35603.0
+C008223,Batticaloa,Retail outlet,Enterprise fibre,64331.0,0.046,35511.0
+C003718,Colombo,Online,Enterprise fibre,40441.0,0.073,35426.0
+C003412,Gampaha,Channel partner,Enterprise fibre,74479.0,0.039,34856.0
+C001908,Gampaha,Retail outlet,Enterprise fibre,27500.0,0.105,34650.0
+C011462,Gampaha,Channel partner,Enterprise fibre,28848.0,0.1,34618.0
+C010443,Colombo,Retail outlet,Enterprise fibre,38409.0,0.075,34568.0
+C011590,Gampaha,Online,Enterprise fibre,32323.0,0.089,34521.0
+C000542,Kandy,Channel partner,Enterprise fibre,25676.0,0.112,34509.0
+C010509,Gampaha,Channel partner,Enterprise fibre,46345.0,0.062,34481.0
+C002474,Gampaha,Online,Enterprise fibre,36830.0,0.078,34473.0
+C006267,Colombo,Online,Enterprise fibre,27351.0,0.105,34462.0
+C011460,Galle,Channel partner,Home broadband,6601.0,0.432,34220.0
+C006259,Galle,Online,Enterprise fibre,27957.0,0.102,34219.0
+C010793,Jaffna,Direct sales,Enterprise fibre,41084.0,0.069,34018.0
+C010427,Matara,Channel partner,Enterprise fibre,38279.0,0.074,33992.0
+C003834,Kandy,Direct sales,Enterprise fibre,39295.0,0.072,33951.0
+C010376,Colombo,Online,Enterprise fibre,24992.0,0.113,33889.0
+C007649,Kandy,Channel partner,Mobile postpaid,4644.0,0.6,33437.0
+C011123,Kandy,Online,Enterprise fibre,38091.0,0.073,33368.0
+C009767,Batticaloa,Channel partner,Enterprise fibre,39109.0,0.071,33321.0
+C009265,Gampaha,Retail outlet,Enterprise fibre,31126.0,0.089,33243.0
+C006597,Colombo,Online,Home broadband,5842.0,0.472,33089.0
+C007605,Galle,Online,Enterprise fibre,29961.0,0.092,33077.0
+C010807,Colombo,Direct sales,Enterprise fibre,31438.0,0.087,32821.0
+C000156,Colombo,Online,Enterprise fibre,44587.0,0.061,32638.0
+C006312,Jaffna,Online,Enterprise fibre,38681.0,0.07,32492.0
+C011836,Colombo,Channel partner,Enterprise fibre,37082.0,0.073,32484.0
+C003630,Kurunegala,Retail outlet,Enterprise fibre,60122.0,0.045,32466.0
+C011643,Gampaha,Online,Enterprise fibre,44231.0,0.061,32377.0
+C009276,Colombo,Channel partner,Enterprise fibre,35396.0,0.075,31856.0
+C005175,Colombo,Online,Mobile postpaid,5978.0,0.444,31851.0
+C004826,Kandy,Online,Enterprise fibre,31214.0,0.085,31838.0
+C007390,Jaffna,Online,Home broadband,5280.0,0.496,31427.0
+C006757,Gampaha,Direct sales,Enterprise fibre,25888.0,0.101,31376.0
+C004928,Jaffna,Channel partner,Enterprise fibre,38851.0,0.067,31236.0
+C005882,Colombo,Direct sales,Enterprise fibre,33247.0,0.078,31119.0
+C009787,Colombo,Direct sales,Home broadband,6744.0,0.383,30995.0
+C010876,Kurunegala,Online,Enterprise fibre,37183.0,0.069,30788.0
+C009452,Colombo,Retail outlet,Mobile postpaid,5605.0,0.456,30671.0
+C002995,Galle,Retail outlet,Enterprise fibre,43006.0,0.059,30448.0
+C002587,Colombo,Channel partner,Enterprise fibre,42273.0,0.06,30437.0
+C007236,Kandy,Direct sales,Enterprise fibre,39622.0,0.064,30430.0
+C009399,Colombo,Online,Home broadband,6046.0,0.415,30109.0
+C007433,Kandy,Online,Home broadband,4768.0,0.522,29867.0
+C005827,Kandy,Online,Enterprise fibre,31502.0,0.079,29864.0
+C001247,Jaffna,Channel partner,Home broadband,4770.0,0.521,29822.0
+C006149,Galle,Channel partner,Enterprise fibre,31438.0,0.079,29803.0
+C008866,Colombo,Channel partner,Enterprise fibre,33945.0,0.073,29736.0
+C011805,Kurunegala,Retail outlet,Enterprise fibre,28119.0,0.088,29694.0
+C011358,Colombo,Channel partner,Enterprise fibre,41177.0,0.06,29647.0
+C009989,Galle,Channel partner,Enterprise fibre,47266.0,0.052,29494.0
+C000559,Colombo,Channel partner,Mobile postpaid,4966.0,0.493,29379.0
+C001212,Colombo,Retail outlet,Home broadband,6365.0,0.382,29177.0
+C006301,Colombo,Direct sales,Home broadband,5118.0,0.469,28804.0
+C008348,Jaffna,Channel partner,Enterprise fibre,31946.0,0.075,28751.0
+C009298,Colombo,Direct sales,Enterprise fibre,47910.0,0.05,28746.0
+C002198,Jaffna,Retail outlet,Enterprise fibre,31095.0,0.077,28732.0
+C000366,Colombo,Channel partner,Enterprise fibre,32299.0,0.074,28682.0
+C007869,Kurunegala,Online,Enterprise fibre,27706.0,0.086,28593.0
+C000808,Gampaha,Channel partner,Enterprise fibre,31824.0,0.074,28260.0
+C004682,Batticaloa,Retail outlet,Mobile postpaid,6240.0,0.377,28230.0
+C003619,Kurunegala,Direct sales,Home broadband,8231.0,0.284,28051.0
+C004884,Gampaha,Channel partner,Enterprise fibre,38318.0,0.061,28049.0
+C002752,Gampaha,Direct sales,Enterprise fibre,41719.0,0.056,28035.0
+C006188,Gampaha,Channel partner,Home broadband,4555.0,0.512,27986.0
+C001423,Colombo,Online,Home broadband,5625.0,0.413,27878.0
+C006434,Anuradhapura,Channel partner,Enterprise fibre,38666.0,0.06,27840.0
+C006215,Colombo,Channel partner,Enterprise fibre,39273.0,0.059,27805.0
+C004671,Galle,Retail outlet,Mobile postpaid,4805.0,0.482,27792.0
+C002111,Kandy,Channel partner,Enterprise fibre,46206.0,0.05,27724.0
+C004742,Kurunegala,Direct sales,Enterprise fibre,32204.0,0.071,27438.0
+C002260,Gampaha,Channel partner,Mobile postpaid,3880.0,0.588,27377.0
+C007012,Batticaloa,Retail outlet,Enterprise fibre,28137.0,0.081,27349.0
+C003233,Kandy,Channel partner,Enterprise fibre,30695.0,0.074,27257.0
+C009169,Colombo,Retail outlet,Enterprise fibre,42835.0,0.053,27243.0
+C007796,Kandy,Online,Enterprise fibre,44484.0,0.051,27224.0
+C010445,Colombo,Direct sales,Mobile postpaid,2876.0,0.784,27057.0
+C009649,Anuradhapura,Online,Enterprise fibre,40232.0,0.056,27036.0
+C002592,Colombo,Retail outlet,Home broadband,5710.0,0.394,26997.0
+C003654,Gampaha,Retail outlet,Home broadband,7036.0,0.317,26765.0
+C009811,Kurunegala,Online,Enterprise fibre,34141.0,0.065,26630.0
+C007716,Anuradhapura,Retail outlet,Enterprise fibre,29834.0,0.074,26493.0
+C001105,Gampaha,Online,Enterprise fibre,43228.0,0.051,26456.0
+C004897,Kurunegala,Channel partner,Enterprise fibre,35483.0,0.062,26399.0
+C002889,Kandy,Online,Home broadband,6313.0,0.348,26363.0
+C002692,Colombo,Channel partner,Enterprise fibre,21112.0,0.104,26348.0
+C004405,Kurunegala,Retail outlet,Home broadband,5772.0,0.379,26251.0
+C002687,Kurunegala,Direct sales,Home broadband,4551.0,0.48,26214.0
+C002644,Colombo,Online,Home broadband,6711.0,0.325,26173.0
+C001478,Colombo,Online,Enterprise fibre,31942.0,0.068,26065.0
+C001096,Colombo,Direct sales,Enterprise fibre,37940.0,0.057,25951.0
+C000770,Colombo,Retail outlet,Enterprise fibre,63489.0,0.034,25904.0
+C003996,Gampaha,Channel partner,Home broadband,4869.0,0.442,25825.0
+C002658,Kurunegala,Online,Mobile postpaid,5046.0,0.426,25795.0
+C005729,Jaffna,Retail outlet,Home broadband,7729.0,0.278,25784.0
+C010900,Colombo,Channel partner,Home broadband,8312.0,0.258,25734.0
+C009194,Colombo,Channel partner,Home broadband,4699.0,0.455,25657.0
+C005843,Kurunegala,Online,Home broadband,4580.0,0.466,25611.0
+C001648,Colombo,Retail outlet,Home broadband,6254.0,0.34,25516.0
+C002013,Kurunegala,Channel partner,Enterprise fibre,30694.0,0.069,25415.0
+C010285,Colombo,Direct sales,Home broadband,6782.0,0.312,25392.0
+C000979,Colombo,Direct sales,Enterprise fibre,58740.0,0.036,25376.0
+C011804,Anuradhapura,Channel partner,Home broadband,5623.0,0.376,25371.0
+C004659,Colombo,Online,Mobile postpaid,4022.0,0.525,25339.0
+C008173,Colombo,Online,Enterprise fibre,43906.0,0.048,25290.0
+C004784,Kandy,Channel partner,Home broadband,4749.0,0.443,25246.0
+C000818,Gampaha,Retail outlet,Home broadband,4181.0,0.503,25237.0
+C005258,Kurunegala,Online,Enterprise fibre,25299.0,0.083,25198.0
+C008969,Anuradhapura,Retail outlet,Mobile postpaid,4355.0,0.482,25189.0
+C007184,Galle,Retail outlet,Enterprise fibre,42745.0,0.049,25134.0
+C001845,Jaffna,Direct sales,Mobile postpaid,4220.0,0.496,25117.0
+C002545,Jaffna,Retail outlet,Enterprise fibre,32197.0,0.065,25114.0
+C000378,Colombo,Retail outlet,Enterprise fibre,33754.0,0.062,25113.0
+C007671,Colombo,Channel partner,Enterprise fibre,38657.0,0.054,25050.0
+C000242,Gampaha,Retail outlet,Enterprise fibre,39373.0,0.053,25041.0
+C011955,Gampaha,Retail outlet,Home broadband,4416.0,0.471,24959.0
+C010038,Kurunegala,Channel partner,Enterprise fibre,47266.0,0.044,24956.0
+C001866,Kandy,Channel partner,Enterprise fibre,30105.0,0.069,24927.0
+C006906,Kandy,Online,Mobile postpaid,3709.0,0.558,24835.0
+C008772,Kandy,Channel partner,Home broadband,6567.0,0.315,24823.0
+C006580,Colombo,Retail outlet,Enterprise fibre,52926.0,0.039,24769.0
+C006468,Gampaha,Online,Mobile postpaid,2894.0,0.713,24761.0
+C001453,Colombo,Channel partner,Enterprise fibre,25782.0,0.08,24751.0
+C004149,Colombo,Direct sales,Home broadband,6949.0,0.296,24683.0
+C000874,Gampaha,Online,Home broadband,5039.0,0.404,24429.0
+C005366,Colombo,Channel partner,Home broadband,4242.0,0.478,24332.0
+C006324,Gampaha,Online,Home broadband,3560.0,0.569,24308.0
+C006094,Colombo,Online,Enterprise fibre,84396.0,0.024,24306.0
+C006416,Jaffna,Online,Enterprise fibre,42968.0,0.047,24234.0
+C004465,Gampaha,Direct sales,Enterprise fibre,32465.0,0.062,24154.0
+C004760,Jaffna,Channel partner,Home broadband,3977.0,0.505,24101.0
+C003235,Matara,Online,Home broadband,5768.0,0.348,24087.0
+C010009,Anuradhapura,Direct sales,Enterprise fibre,34596.0,0.058,24079.0
+C004372,Kurunegala,Direct sales,Enterprise fibre,43574.0,0.046,24053.0
+C004363,Galle,Direct sales,Enterprise fibre,43535.0,0.046,24031.0
+C004020,Gampaha,Online,Enterprise fibre,17556.0,0.114,24017.0
+C003068,Colombo,Direct sales,Enterprise fibre,35735.0,0.056,24014.0
+C007784,Batticaloa,Online,Home broadband,5202.0,0.384,23971.0
+C004739,Kandy,Online,Home broadband,3907.0,0.511,23958.0
+C003324,Anuradhapura,Channel partner,Home broadband,5353.0,0.372,23896.0
+C004313,Gampaha,Direct sales,TV,3286.0,0.606,23896.0
+C005894,Colombo,Channel partner,Home broadband,5117.0,0.389,23886.0
+C000656,Colombo,Direct sales,Enterprise fibre,31552.0,0.063,23853.0
+C011987,Matara,Channel partner,Enterprise fibre,26498.0,0.075,23848.0
+C001979,Matara,Online,Home broadband,4095.0,0.484,23784.0
+C008190,Colombo,Online,Home broadband,3872.0,0.511,23743.0
+C001635,Colombo,Online,Home broadband,3616.0,0.547,23735.0
+C001268,Kandy,Online,Mobile postpaid,4196.0,0.469,23615.0
+C000500,Colombo,Channel partner,Mobile postpaid,3083.0,0.638,23603.0
+C007268,Jaffna,Retail outlet,Enterprise fibre,47914.0,0.041,23574.0
+C005107,Matara,Channel partner,Mobile postpaid,6634.0,0.296,23564.0
+C011270,Kurunegala,Direct sales,Enterprise fibre,33671.0,0.058,23435.0
+C001016,Gampaha,Online,Home broadband,4542.0,0.429,23382.0
+C011673,Colombo,Direct sales,Enterprise fibre,34148.0,0.057,23357.0
+C006995,Kurunegala,Online,Enterprise fibre,36686.0,0.053,23332.0
+C007906,Colombo,Retail outlet,Enterprise fibre,35990.0,0.054,23322.0
+C007212,Gampaha,Online,Mobile postpaid,4530.0,0.429,23320.0
+C001300,Galle,Channel partner,Enterprise fibre,48543.0,0.04,23301.0
+C010378,Gampaha,Channel partner,Mobile postpaid,4577.0,0.424,23288.0
+C010733,Kurunegala,Channel partner,Enterprise fibre,51050.0,0.038,23279.0
+C003716,Galle,Retail outlet,Mobile postpaid,4261.0,0.452,23112.0
+C010298,Gampaha,Direct sales,Home broadband,6262.0,0.307,23069.0
+C006516,Colombo,Direct sales,Enterprise fibre,44699.0,0.043,23065.0
+C007976,Jaffna,Direct sales,Mobile postpaid,3445.0,0.557,23026.0
+C011024,Matara,Online,Mobile postpaid,4180.0,0.456,22873.0
+C009798,Colombo,Online,Mobile postpaid,4390.0,0.433,22810.0
+C005422,Jaffna,Direct sales,Enterprise fibre,46349.0,0.041,22804.0
+C003500,Anuradhapura,Direct sales,Enterprise fibre,63179.0,0.03,22744.0
+C007640,Colombo,Direct sales,Enterprise fibre,35058.0,0.054,22718.0
+C001693,Gampaha,Online,Home broadband,3297.0,0.574,22710.0
+C003331,Kandy,Online,Home broadband,6436.0,0.294,22706.0
+C001612,Gampaha,Channel partner,Mobile postpaid,3098.0,0.61,22677.0
+C002800,Colombo,Channel partner,Enterprise fibre,40112.0,0.047,22623.0
+C009704,Gampaha,Channel partner,Enterprise fibre,40978.0,0.046,22620.0
+C011782,Gampaha,Channel partner,Home broadband,3920.0,0.48,22579.0
+C002144,Colombo,Channel partner,Enterprise fibre,30701.0,0.061,22473.0
+C002209,Gampaha,Direct sales,Home broadband,6304.0,0.297,22467.0
+C004716,Colombo,Online,Home broadband,6094.0,0.307,22450.0
+C007326,Anuradhapura,Online,Mobile postpaid,3632.0,0.515,22446.0
+C002938,Kurunegala,Channel partner,Enterprise fibre,46708.0,0.04,22420.0
+C007168,Anuradhapura,Direct sales,Mobile postpaid,5527.0,0.338,22418.0
+C001465,Colombo,Direct sales,Home broadband,6499.0,0.287,22383.0
+C006369,Colombo,Channel partner,Mobile postpaid,3914.0,0.475,22310.0
+C008504,Kurunegala,Channel partner,Mobile postpaid,2902.0,0.64,22287.0
+C006302,Kandy,Online,Mobile postpaid,5680.0,0.326,22220.0
+C005936,Colombo,Channel partner,Home broadband,4738.0,0.39,22174.0
+C002887,Gampaha,Channel partner,Home broadband,5004.0,0.369,22158.0
+C010499,Colombo,Direct sales,Mobile postpaid,3942.0,0.468,22138.0
+C005836,Kurunegala,Channel partner,Home broadband,3915.0,0.471,22128.0
+C011105,Gampaha,Online,Enterprise fibre,73581.0,0.025,22074.0
+C005562,Batticaloa,Direct sales,Enterprise fibre,28296.0,0.065,22071.0
+C003341,Gampaha,Channel partner,Enterprise fibre,55676.0,0.033,22048.0
+C005206,Gampaha,Online,Mobile postpaid,4258.0,0.431,22022.0
+C009044,Colombo,Channel partner,Home broadband,5073.0,0.361,21976.0
+C000273,Gampaha,Online,Home broadband,8150.0,0.224,21907.0
+C001091,Colombo,Channel partner,Enterprise fibre,30410.0,0.06,21895.0
+C007798,Kurunegala,Retail outlet,TV,3484.0,0.523,21866.0
+C005514,Colombo,Direct sales,Enterprise fibre,38755.0,0.047,21858.0
+C004629,Matara,Direct sales,Mobile postpaid,4337.0,0.42,21858.0
+C009485,Jaffna,Online,Home broadband,5201.0,0.35,21844.0
+C007931,Gampaha,Retail outlet,Enterprise fibre,29815.0,0.061,21825.0
+C007774,Colombo,Online,Enterprise fibre,33675.0,0.054,21821.0
+C005900,Colombo,Channel partner,Home broadband,5077.0,0.358,21811.0
+C000109,Colombo,Direct sales,Mobile postpaid,4231.0,0.427,21680.0
+C006045,Colombo,Channel partner,Enterprise fibre,36131.0,0.05,21679.0
+C000278,Colombo,Direct sales,Enterprise fibre,23095.0,0.078,21617.0
+C007803,Batticaloa,Retail outlet,Enterprise fibre,33977.0,0.053,21609.0
+C010238,Galle,Channel partner,Home broadband,3400.0,0.529,21583.0
+C005010,Colombo,Channel partner,Home broadband,5037.0,0.357,21579.0
+C007114,Kandy,Online,Enterprise fibre,66570.0,0.027,21569.0
+C008189,Batticaloa,Online,Enterprise fibre,28027.0,0.064,21525.0
+C004213,Batticaloa,Direct sales,Enterprise fibre,38162.0,0.047,21523.0
+C003809,Colombo,Channel partner,Home broadband,3449.0,0.52,21522.0
+C009351,Batticaloa,Direct sales,Enterprise fibre,25585.0,0.07,21491.0
+C002501,Jaffna,Channel partner,Home broadband,4826.0,0.371,21485.0
+C001142,Colombo,Channel partner,Mobile postpaid,3300.0,0.542,21463.0
+C002741,Kandy,Channel partner,Enterprise fibre,37231.0,0.048,21445.0
+C004703,Galle,Retail outlet,Home broadband,3399.0,0.525,21414.0
+C010180,Kandy,Channel partner,Home broadband,3301.0,0.54,21390.0
+C005214,Kurunegala,Direct sales,Home broadband,4840.0,0.368,21373.0
+C010558,Colombo,Direct sales,Enterprise fibre,44386.0,0.04,21305.0
+C006947,Jaffna,Retail outlet,Enterprise fibre,28629.0,0.062,21300.0
+C006880,Gampaha,Retail outlet,Enterprise fibre,35483.0,0.05,21290.0
+C007578,Kandy,Channel partner,Enterprise fibre,38476.0,0.046,21239.0
+C005573,Colombo,Online,Mobile postpaid,5216.0,0.339,21219.0
+C002529,Kandy,Online,Enterprise fibre,26745.0,0.066,21182.0
+C010929,Galle,Channel partner,Enterprise fibre,34605.0,0.051,21178.0
+C010439,Jaffna,Retail outlet,Enterprise fibre,29382.0,0.06,21155.0
+C002031,Kurunegala,Online,Home broadband,5850.0,0.301,21130.0
+C003052,Gampaha,Channel partner,Mobile postpaid,4418.0,0.397,21047.0
+C004067,Jaffna,Direct sales,Mobile postpaid,3452.0,0.508,21043.0
+C001383,Colombo,Retail outlet,Enterprise fibre,24683.0,0.071,21030.0
+C006515,Colombo,Online,Home broadband,4278.0,0.409,20996.0
+C009414,Galle,Online,Mobile postpaid,3941.0,0.443,20950.0
+C011714,Galle,Retail outlet,Enterprise fibre,51338.0,0.034,20946.0
+C001408,Kurunegala,Channel partner,Enterprise fibre,36268.0,0.048,20890.0
+C000973,Colombo,Channel partner,Enterprise fibre,28045.0,0.062,20865.0
+C009472,Gampaha,Retail outlet,Home broadband,5237.0,0.332,20864.0
+C000768,Kandy,Direct sales,Enterprise fibre,34763.0,0.05,20858.0
+C001084,Colombo,Online,Enterprise fibre,37707.0,0.046,20814.0
+C007478,Colombo,Direct sales,Enterprise fibre,57555.0,0.03,20720.0
+C006921,Galle,Online,Mobile postpaid,4187.0,0.412,20701.0
+C007269,Galle,Direct sales,Home broadband,3858.0,0.447,20694.0
+C011983,Anuradhapura,Channel partner,Home broadband,5743.0,0.299,20606.0
+C008066,Colombo,Channel partner,Enterprise fibre,49051.0,0.035,20601.0
+C002577,Kurunegala,Channel partner,Home broadband,4891.0,0.351,20601.0
+C006866,Kandy,Channel partner,Home broadband,8744.0,0.196,20566.0
+C003420,Kandy,Online,Home broadband,5428.0,0.315,20518.0
+C010859,Colombo,Direct sales,Enterprise fibre,40648.0,0.042,20487.0
+C004159,Colombo,Retail outlet,Mobile postpaid,4748.0,0.359,20454.0
+C001344,Galle,Retail outlet,Home broadband,5009.0,0.34,20437.0
+C005091,Gampaha,Retail outlet,Enterprise fibre,34033.0,0.05,20420.0
+C001249,Jaffna,Channel partner,Enterprise fibre,44678.0,0.038,20373.0
+C008021,Kandy,Online,Home broadband,7240.0,0.234,20330.0
+C006457,Kandy,Channel partner,Enterprise fibre,42278.0,0.04,20293.0
+C011580,Batticaloa,Channel partner,Mobile postpaid,4298.0,0.393,20269.0
+C006775,Colombo,Channel partner,Home broadband,5942.0,0.284,20250.0
+C000648,Kurunegala,Retail outlet,Home broadband,4894.0,0.344,20202.0
+C000223,Gampaha,Direct sales,Home broadband,6035.0,0.278,20133.0
+C000311,Kandy,Channel partner,Enterprise fibre,47913.0,0.035,20123.0
+C001840,Gampaha,Channel partner,Enterprise fibre,32862.0,0.051,20112.0
+C007589,Gampaha,Retail outlet,Enterprise fibre,54040.0,0.031,20103.0
+C000684,Matara,Channel partner,Mobile postpaid,4340.0,0.386,20103.0
+C003293,Gampaha,Direct sales,Enterprise fibre,27424.0,0.061,20074.0
+C002010,Colombo,Channel partner,Enterprise fibre,23491.0,0.071,20014.0
+C001813,Galle,Channel partner,Mobile postpaid,4986.0,0.334,19984.0
+C010549,Kurunegala,Channel partner,Mobile postpaid,3251.0,0.509,19857.0
+C004279,Gampaha,Channel partner,Mobile postpaid,4931.0,0.335,19823.0
+C004441,Kurunegala,Retail outlet,Enterprise fibre,41290.0,0.04,19819.0
+C002715,Gampaha,Retail outlet,Home broadband,3851.0,0.426,19686.0
+C004737,Anuradhapura,Channel partner,Mobile postpaid,2668.0,0.614,19658.0
+C003582,Gampaha,Direct sales,Home broadband,5345.0,0.306,19627.0
+C005256,Colombo,Direct sales,Home broadband,4712.0,0.346,19564.0
+C007183,Colombo,Channel partner,Enterprise fibre,41757.0,0.039,19542.0
+C004632,Colombo,Channel partner,Home broadband,7347.0,0.221,19484.0
+C006904,Colombo,Direct sales,Home broadband,4437.0,0.365,19434.0
+C010293,Colombo,Direct sales,Home broadband,4059.0,0.399,19434.0
+C011065,Kandy,Channel partner,Home broadband,7223.0,0.224,19415.0
+C008664,Colombo,Channel partner,Enterprise fibre,27404.0,0.059,19402.0
+C007120,Kurunegala,Online,Enterprise fibre,55710.0,0.029,19387.0
+C005752,Jaffna,Direct sales,Enterprise fibre,43612.0,0.037,19364.0
+C002674,Gampaha,Channel partner,Mobile postpaid,3503.0,0.459,19295.0
+C009240,Kurunegala,Channel partner,Home broadband,5782.0,0.278,19289.0
+C007435,Galle,Online,Home broadband,6583.0,0.244,19275.0
+C000865,Galle,Online,Home broadband,5876.0,0.272,19179.0
+C007994,Gampaha,Retail outlet,Home broadband,5811.0,0.275,19176.0
+C008906,Colombo,Online,Home broadband,4914.0,0.325,19165.0
+C002585,Colombo,Online,Home broadband,4334.0,0.368,19139.0
+C000206,Colombo,Direct sales,Enterprise fibre,39854.0,0.04,19130.0
+C004482,Matara,Online,Mobile postpaid,3363.0,0.474,19129.0
+C010627,Galle,Retail outlet,Home broadband,4319.0,0.369,19125.0
+C007599,Matara,Online,Home broadband,3987.0,0.398,19042.0
+C007066,Galle,Channel partner,Enterprise fibre,36739.0,0.043,18957.0
+C010005,Gampaha,Online,Mobile postpaid,3368.0,0.469,18955.0
+C001985,Anuradhapura,Direct sales,Enterprise fibre,42627.0,0.037,18926.0
+C002928,Galle,Retail outlet,Mobile postpaid,5330.0,0.295,18868.0
+C007410,Gampaha,Retail outlet,Home broadband,5152.0,0.305,18856.0
+C009956,Gampaha,Direct sales,Enterprise fibre,43574.0,0.036,18824.0
+C011868,Gampaha,Channel partner,Enterprise fibre,43570.0,0.036,18822.0
+C001789,Jaffna,Online,Home broadband,6840.0,0.229,18796.0
+C001182,Colombo,Channel partner,Mobile postpaid,2801.0,0.559,18789.0
+C008972,Kandy,Retail outlet,Home broadband,5886.0,0.266,18788.0
+C003376,Galle,Direct sales,Enterprise fibre,30076.0,0.052,18767.0
+C009369,Kurunegala,Retail outlet,Home broadband,5980.0,0.261,18729.0
+C008368,Matara,Online,Mobile postpaid,3796.0,0.41,18676.0
+C007585,Matara,Direct sales,Enterprise fibre,48441.0,0.032,18601.0
+C007090,Colombo,Online,Mobile postpaid,4015.0,0.386,18597.0
+C010841,Galle,Retail outlet,Mobile postpaid,3167.0,0.489,18584.0
+C003521,Colombo,Direct sales,Mobile postpaid,2648.0,0.583,18525.0
+C009258,Kandy,Retail outlet,Mobile postpaid,3744.0,0.411,18465.0
+C010854,Batticaloa,Online,Enterprise fibre,26073.0,0.059,18460.0
+C010875,Gampaha,Online,Enterprise fibre,38437.0,0.04,18450.0
+C011169,Kurunegala,Channel partner,Home broadband,4507.0,0.341,18443.0
+C002900,Colombo,Channel partner,Mobile postpaid,5004.0,0.307,18435.0
+C009874,Anuradhapura,Online,Home broadband,5186.0,0.296,18421.0
+C006871,Gampaha,Direct sales,TV,3634.0,0.422,18403.0
+C002230,Anuradhapura,Online,Home broadband,6954.0,0.22,18359.0
+C002153,Matara,Retail outlet,Enterprise fibre,46362.0,0.033,18359.0
+C007375,Kandy,Channel partner,Home broadband,7135.0,0.214,18323.0
+C005793,Colombo,Channel partner,Mobile postpaid,3540.0,0.431,18309.0
+C010510,Gampaha,Online,Enterprise fibre,52537.0,0.029,18283.0
+C004655,Gampaha,Online,Home broadband,3842.0,0.396,18257.0
+C002471,Galle,Online,Home broadband,5251.0,0.289,18210.0
+C004182,Colombo,Direct sales,Mobile postpaid,3763.0,0.403,18198.0
+C010237,Gampaha,Online,Mobile postpaid,2956.0,0.513,18197.0
+C009133,Gampaha,Retail outlet,Enterprise fibre,30940.0,0.049,18193.0
+C003563,Colombo,Direct sales,Enterprise fibre,40965.0,0.037,18188.0
+C003072,Galle,Direct sales,Home broadband,4094.0,0.37,18177.0
+C000314,Gampaha,Channel partner,Home broadband,4641.0,0.326,18156.0
+C008909,Colombo,Channel partner,Mobile postpaid,4042.0,0.374,18140.0
+C007152,Gampaha,Direct sales,Mobile postpaid,3264.0,0.463,18135.0
