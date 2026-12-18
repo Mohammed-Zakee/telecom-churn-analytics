@@ -66,7 +66,8 @@ def main():
         s = cc[cc.contract == c]
         dash.add_trace(go.Bar(x=s.complaints, y=s.churn_rate_pct, name=c), 2, 2)
     dash.update_layout(height=760, title="Telecom sales & churn dashboard (synthetic data)", barmode="group")
-    dash.write_html(out / "dashboard.html", include_plotlyjs="cdn")
+    # A fixed div id keeps the file byte-identical between runs, so re-running causes no git diff.
+    dash.write_html(out / "dashboard.html", include_plotlyjs="cdn", div_id="churn-dashboard")
     print(f"\nDashboard: {out/'dashboard.html'}")
 
 

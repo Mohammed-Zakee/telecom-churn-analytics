@@ -1,5 +1,7 @@
 # Telecom Sales & Churn Analytics
 
+[![Tests](https://github.com/Mohammed-Zakee/telecom-churn-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/Mohammed-Zakee/telecom-churn-analytics/actions/workflows/tests.yml)
+
 An end-to-end business-intelligence and data-science project for a telecom operator: **SQL KPI reporting**, an **interactive dashboard**, a **churn prediction model** and a **ranked retention list** of the customers most worth saving.
 
 It mirrors the day-to-day work of an enterprise sales analytics team: report revenue, collections and churn by region, channel and product, explain what drives churn, and tell the sales team which customers to call first.
